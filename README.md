@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 I’m currently learning **HTML**, **CSS** and **Javascript**
 
-![Chill](https://media1.tenor.com/m/fyv6H3zrw_MAAAAd/chainsaw-man-csm.gif)
+![Chill](https://media1.tenor.com/m/vdb0ZiX4464AAAAC/vrc-coffee-vrc.gif)
