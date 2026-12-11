@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 I’m currently learning **HTML**, **CSS** and **Javascript**
 
-![Chill](https://media1.tenor.com/m/vdb0ZiX4464AAAAC/vrc-coffee-vrc.gif)
+![Chill](https://media1.tenor.com/m/vdb0ZiX4464AAAAd/vrc-coffee-vrc.gif)
