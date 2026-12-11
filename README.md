@@ -15,4 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 🌱 I’m currently learning **HTML**, **CSS** and **Javascript**
+I’m currently learning **HTML**, **CSS** and **Javascript**
+
+![Chill](https://media1.tenor.com/m/vdb0ZiX4464AAAAd/vrc-coffee-vrc.gif)
